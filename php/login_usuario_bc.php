@@ -20,7 +20,7 @@ echo "Filas encontradas: " . mysqli_num_rows($validar_login) . "<br>";
 
 if (mysqli_num_rows($validar_login) > 0) {
     $_SESSION['usuario'] = $correo_electronico;
-    header("location: ../mercedesIndex.php");
+    header("location: ../SueñoDoradosindex.php");
     exit;
 } else {
     echo '

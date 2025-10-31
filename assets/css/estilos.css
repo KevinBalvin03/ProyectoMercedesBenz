@@ -24,7 +24,7 @@ body {
     display: grid;
     grid-template-rows: 100px 1fr;
     color: white;
-    background-color: rgba(44, 44, 44, 0.973);
+    background-color: #cfb9a2;
     z-index: 2;
 
 }
@@ -41,7 +41,7 @@ body {
     left: 0;
     width: 100%;
     height: 620px;
-    background-image: linear-gradient(180deg, #0000008c 0%, #0000008c 100%), url('../images/CarFondo.webp');
+    background-image: linear-gradient(180deg, #0000008c 0%, #0000008c 100%), url('../images/jewelryBC.jpg');
     background-size: cover;
     clip-path: polygon(0 0, 100% 0, 100% 80%, 50% 95%, 0 80%);
 } 
@@ -110,9 +110,9 @@ body {
 
 .cta {
     display: inline-block;
-    background-color: #2091F9;
+    background-color: #f9e320;
     justify-self: center;
-    color: #fff;
+    color: #ffffff;
     text-decoration: none;
     padding: 13px 30px;
     border-radius: 32px;
@@ -125,7 +125,7 @@ body {
 }
 
 .subtitle {
-    color: #044bbd;
+    color: #e9ac6a;
     font-size: 2rem;
     margin-bottom: 25px;
 }
@@ -163,10 +163,7 @@ body {
 /* Knowledge */
 
 .knowledge {
-    background-color: #e5e5f7;
-    background-image: radial-gradient(#444cf7 0.5px, transparent 0.5px), radial-gradient(#444cf7 0.5px, #e5e5f7 0.5px);
-    background-size: 20px 20px;
-    background-position: 0 0, 10px 10px;
+    background-color: #f7ece0;
     overflow: hidden;
 }
 
@@ -174,11 +171,16 @@ body {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 5em;
-    align-items: center;
+    align-items: center;  /* centra verticalmente */
+    justify-content: center; /* centra horizontalmente */
 }
 
 .knowledge__picture {
-    max-width: 500px;
+    width: 100%;
+    max-width: 400px;
+    height: auto;  /* <-- quita la altura fija */
+    justify-self: center; /* centra horizontalmente dentro de su celda */
+    align-self: center;   /* centra verticalmente dentro de su celda */
 }
 
 .knowledge__paragraph {
@@ -207,7 +209,7 @@ body {
 }
 
 .price__element {
-    background-color: rgb(137, 235, 230);
+    background-color: #f3e1cd;
     text-align: center;
     border-radius: 10px;
     width: 330px;
@@ -215,17 +217,17 @@ body {
     --color-plan: #696871;
     --color-price: #1D293F;
     --bg-cta: #fff;
-    --color-cta: #5454D4;
+    --color-cta: #ebb978;
     --color-items: #696871;
 }
 
 .price__element--best {
     width: 370px;
     padding: 60px 40px;
-    background-color: rgb(96, 211, 205);
+    background-color: #f1912b;
     --color-plan: rgb(255 255 255 / 75%);
     --color-price: #fff;
-    --bg-cta: rgb(18, 87, 83);  
+    --bg-cta: rgb(241, 184, 60);  
     --color-cta: #FFF;
     --color-items: #fff;
 }
@@ -278,8 +280,8 @@ body {
 /* Testimony */
 
 .testimony {
-    background-color: #e5e5f7;
-}
+    background-color: #f7ece0;
+    }
 
 .testimony__container {
     display: grid;
@@ -320,7 +322,7 @@ body {
 }
 
 .testimony__course {
-    background-color: royalblue;
+    background-color: rgb(241, 185, 110);
     color: #fff;
     display: inline-block;
     padding: 5px;
@@ -347,7 +349,7 @@ body {
 .questions__padding {
     padding: 0;
     transition: padding .3s;
-    border: 1px solid #5454D4;
+    border: 2px solid rgb(241, 185, 110);
     border-radius: 6px;
 }
 
@@ -366,13 +368,13 @@ body {
     font-size: 20px;
     padding: 30px 0 30px;
     cursor: pointer;
-    color: var(--color-title);
+    color: rgb(240, 132, 61);
     justify-content: space-between;
 }
 
 .questions__arrow {
     border-radius: 50%;
-    background-color: var(--color-title);
+    background-color: rgb(240, 132, 61);
     width: 25px;
     height: 25px;
     display: flex;
@@ -412,7 +414,7 @@ body {
   font-size: 20px;
   border: none;
   outline: none;
-  background-color: #2091F9;
+  background-color:rgb(231, 104, 19);
   color: white;
   cursor: pointer;
   padding: 12px 16px;
@@ -429,7 +431,7 @@ body {
 /* Footer */
 
 .footer {
-    background-color: #1D293F;
+    background-color: #e2b88b;
 }
 
 .footer__title {
